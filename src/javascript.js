@@ -1035,7 +1035,7 @@ addBookToLibrary(
     "Il collezionista di paure",
     "Goran Vojnović",
     160,
-    false,
+    true,
     "img/Strahov.jpg",
     "https://forumeditrice.it/percorsi/lingua-e-letteratura/s-confini/il-collezionista-di-paure?version=paper",
     ["contemporary","historical_fiction","humor","novel","slovenia"]
@@ -1044,7 +1044,7 @@ addBookToLibrary(
     "Jugoslavia, terra mia",
     "Goran Vojnović",
     292,
-    false,
+    "started",
     "img/Jugo.jpg",
     "https://forumeditrice.it/percorsi/lingua-e-letteratura/s-confini/jugoslavia-terra-mia",
     ["contemporary","historical_fiction","humor","novel","slovenia"]
