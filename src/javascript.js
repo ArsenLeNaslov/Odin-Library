@@ -369,7 +369,7 @@ addBookToLibrary(
     "The Glittering Plain",
     "William Morris",
     240,
-    false,
+    "started",
     "img/Glittering.jpg",
     "https://www.professorsbookshelf.com/books/glittering-plain",
     ["fairy_tales","fantasy","folklore"]
@@ -873,7 +873,7 @@ addBookToLibrary(
     "Images from Dreams",
     "Ivan Cankar",
     315,
-    false,
+    true,
     "img/Sanje.png",
     "https://beletrinadigital.si/e-knjiga/images-from-dreams",
     ["anthology","essay","historical","literature","political","slovenia"]
@@ -945,7 +945,7 @@ addBookToLibrary(
     "Slovene-Italian Relations 1880–1956",
     "Report of the Slovene-Italian Historical and Cultural Commission",
     120,
-    false,
+    true,
     "img/Zgodovinsko-Kulturne Komisije.png",
     "hhttps://www.gov.si/en/news/2026-02-13-reprint-of-the-book-slovene-italian-relations-18801956-report-of-the-slovene-italian-historical-and-cultural-commission/",
     ["contemporary","historical","journalism","non_fiction","slovenia","trieste","war"]
@@ -999,7 +999,7 @@ addBookToLibrary(
     "Izbrisana - I Cancellati",
     "Miha Mazzini",
     288,
-    false,
+    "started",
     "img/Izbrisana.png",
     "https://www.bottegaerranteedizioni.it/product/i-cancellati/",
     ["contemporary","historical_fiction","novel","slovenia", "war"]
@@ -1044,7 +1044,7 @@ addBookToLibrary(
     "Jugoslavia, terra mia",
     "Goran Vojnović",
     292,
-    "started",
+    true,
     "img/Jugo.jpg",
     "https://forumeditrice.it/percorsi/lingua-e-letteratura/s-confini/jugoslavia-terra-mia",
     ["contemporary","historical_fiction","humor","novel","slovenia"]
@@ -1071,7 +1071,7 @@ addBookToLibrary(
     "Railing – Il giro della Slovenia in treno",
     "Davide Ukmar",
     63,
-    false,
+    true,
     "img/Railing.png",
     "https://bora.la/2025/03/24/railing-il-giro-della-slovenia-in-treno-il-nuovo-libro-di-davide-ukmar-e-disponibile-su-amazon/",
     ["non_fiction","slovenia","travel"]
