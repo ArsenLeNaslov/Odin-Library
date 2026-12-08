@@ -369,7 +369,7 @@ addBookToLibrary(
     "The Glittering Plain",
     "William Morris",
     240,
-    "started",
+    true,
     "img/Glittering.jpg",
     "https://www.professorsbookshelf.com/books/glittering-plain",
     ["fairy_tales","fantasy","folklore"]
