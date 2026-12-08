@@ -720,7 +720,7 @@ addBookToLibrary(
     "Borba",
     "Milan Pahor",
     286,
-    false,
+    "started",
     "img/Borba.png",
     "https://www.ztt-est.it/it/libri/borba",
     ["contemporary","historical","journalism","political","slovenia","trieste","war"]
